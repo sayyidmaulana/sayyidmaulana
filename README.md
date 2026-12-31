@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Sayyid Maulana
 
-iOS Developer from Yogyakarta, Indonesia. I build mobile apps and occasionally dabble in web development. Currently working at **BRI via Indocyber**.
+iOS Developer from Yogyakarta, Indonesia. I build mobile apps and occasionally dabble in web development. Currently working at **My Personal Space**.
 
 When I'm not coding, I'm working on my personal space — an AI-powered project I'm building together with my AI assistant.
 
@@ -8,19 +8,13 @@ When I'm not coding, I'm working on my personal space — an AI-powered project 
 
 ## 🔭 What I'm Working On
 
-### My Personal Space
-An AI ecosystem that includes:
-- **AI Router API** — A unified API gateway for routing requests to multiple AI models
-- **WhatsApp Bot** — An AI assistant integrated with WhatsApp for everyday tasks
-- **Automation Tools** — Various automation solutions built around AI capabilities
-
 *Still in development, but getting better every day.*
 
 ---
 
 ## 📫 Let's Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-sandroid.my.id-blue?style=flat&logo=vercel)](https://matkulfe-nginapyuk.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-matkulfe-nginapyuk.vercel.app-blue?style=flat&logo=vercel)](https://matkulfe-nginapyuk.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-sayyidmaulana-black?style=flat&logo=github)](https://github.com/sayyidmaulana)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:sayyidmaulanaofficial@gmail.com)
 
